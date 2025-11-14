@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Celebrare - Wedding & Event Invitations</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <img src="assets/images/logo1.png" alt="Celebrare Logo" class="logo">
+    <nav class="nav">
+      <a href="#features">Features</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#how">How it works</a>
+      <a href="#contact" class="btn">Request Card</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <h1>Make Your <span class="accent">Special Day</span> Unforgettable</h1>
+      <p>Design wedding cards, send invites, and manage RSVPs — simple, fast, and elegant.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn primary">Request Your Card</a>
+        <a href="#gallery" class="btn ghost">See Gallery</a>
+      </div>
+    </div>
+    <div class="hero-illustration">
+      <img src="assets/images/6.jpg" alt="Wedding Illustration">
+    </div>
+  </div>
+</section>
+
+<section id="features" class="features container">
+  <h2>Our Features</h2>
+  <div class="features-grid">
+    <div class="feature-card">
+      <img src="assets/images/fast.webp" alt="Fast Delivery">
+      <h3>Fast Delivery</h3>
+      <p>Send invitations instantly to your guests with reliable delivery.</p>
+    </div>
+    <div class="feature-card">
+      <img src="assets/images/secure.jpg" alt="Secure Payments">
+      <h3>Secure Payments</h3>
+      <p>Safe and easy payment options for your wedding cards and bookings.</p>
+    </div>
+    <div class="feature-card">
+      <img src="assets/images/sport.png" alt="24/7 Support">
+      <h3>24/7 Support</h3>
+      <p>We’re always here to help you with your wedding card needs.</p>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" class="gallery container">
+  <h2>Gallery</h2>
+  <div class="slider" id="simple-slider" aria-roledescription="carousel">
+    <div class="slides">
+      <div class="slide"><img src="assets/images/1.jpeg" alt="Slide 1"></div>
+      <div class="slide"><img src="assets/images/2.jpg" alt="Slide 2"></div>
+      <div class="slide"><img src="assets/images/3.jpeg" alt="Slide 3"></div>
+      <div class="slide"><img src="assets/images/4.webp" alt="Slide 4"></div>
+    </div>
+    <button class="slider-btn prev" aria-label="Previous slide">&lt;</button>
+    <button class="slider-btn next" aria-label="Next slide">&gt;</button>
+    <div class="dots" id="slider-dots"></div>
+  </div>
+</section>
+
+<section id="how" class="how container">
+  <h2>How It Works</h2>
+  <ol class="steps">
+    <li><strong>Create</strong> your wedding card design in seconds.</li>
+    <li><strong>Customize</strong> invites with details, RSVP options, and guest list.</li>
+    <li><strong>Share</strong> and manage RSVPs effortlessly online.</li>
+  </ol>
+</section>
+
+<section id="contact" class="contact container">
+  <h2>Request Your Wedding Card</h2>
+  
+  <form id="wedding-form" class="demo-form">
+    <label>Bride's Name
+      <input type="text" name="bride" placeholder="Enter Bride's Name" required>
+    </label>
+
+    <label>Groom's Name
+      <input type="text" name="groom" placeholder="Enter Groom's Name" required>
+    </label>
+
+    <label>Email
+      <input type="email" name="email" placeholder="Enter Your Email" required>
+    </label>
+
+    <label>Phone Number
+      <input type="tel" name="phone" placeholder="Enter Phone Number" required>
+    </label>
+
+    <label>Event Date
+      <input type="date" name="event-date" id="event-date" required>
+    </label>
+
+    <label>Venue
+      <input type="text" name="venue" placeholder="Enter Event Venue" required>
+    </label>
+
+    <label>Number of Guests
+      <input type="number" name="guests" placeholder="Approximate Guest Count" required>
+    </label>
+
+    <label>Theme / Color Preference
+      <input type="text" name="theme" placeholder="E.g., Traditional, Modern, Floral">
+    </label>
+
+    <label>Message / Special Instructions
+      <textarea name="message" rows="4" placeholder="Any special requests..."></textarea>
+    </label>
+
+    <div class="form-actions">
+      <button type="submit" class="btn primary">Submit Request</button>
+    </div>
+
+    <div id="form-result" class="form-result" aria-live="polite"></div>
+  </form>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-container">
+    <div class="footer-about">
+      <h3>Celebrare</h3>
+      <p>Your wedding card and event invitation platform — clean, fast, and beautiful.</p>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#how">How It Works</a></li>
+        <li><a href="#contact">Request Card</a></li>
+      </ul>
+    </div>
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p>Email: info@celebrareweddings.com</p>
+      <p>Phone: +91 98765 43210</p>
+      <p>Address: 123 Celebration Lane, Delhi, India</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 Celebrare. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script src="js/slider.js"></script>
+<script src="js/form.js"></script>
+<script>
+  
+  const today = new Date().toISOString().split('T')[0];
+  document.getElementById('event-date').setAttribute('min', today);
+</script>
+</body>
+</html>
